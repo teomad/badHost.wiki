@@ -1,0 +1,1 @@
+![Ok](![CI](https://github.com/MaDXakeR039/badHost/workflows/CI/badge.svg?branch=MaDXakeR039-patch-1&event=issues))
